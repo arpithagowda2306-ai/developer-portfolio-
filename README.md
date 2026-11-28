@@ -1,18 +1,19 @@
-# TaskFlow – Task Management Dashboard
+# Developer Portfolio
 
 ## About
-TaskFlow is a task management dashboard designed to help users organize their tasks and keep track of their work in one place. It provides a simple interface for managing daily activities and improving productivity.
+This is my personal developer portfolio website, created to showcase my projects, skills, and journey as a developer. It provides a central place to explore my work and learn more about me.
 
 ## Features
-- Task management interface
-- Dashboard layout for organizing work
-- Simple and user-friendly design
+- Personal introduction
+- Project showcase
+- Skills section
+- Contact information
 
 ## Technologies Used
-Add the technologies used in your project here, such as HTML, CSS, and JavaScript.
+Add the technologies used in your portfolio here, such as HTML, CSS, and JavaScript.
 
 ## Live Demo
-https://arpithagowda2306-ai.github.io/taskflow--dashboard/
+https://arpithagowda2306-ai.github.io/developer-portfolio/
 
 ## Author
 Arpitha Gowda
